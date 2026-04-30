@@ -14,6 +14,10 @@ body {
     background-color: #00050A;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 .hero header {
     width: 1120px;
     margin-top: 56px;
@@ -23,27 +27,34 @@ body {
 
 }
 
-.btn-primary{
+.btn-primary,
+.btn-secondary {
     background-color: #7D298A;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
     color: #F8FBFB;
     text-decoration: none;
-    display: flex;
     font-size: 14px;
-    font-weight: 700;
+    font-weight: bold;
     padding-left: 20px;
     padding-right: 20px;
     border-radius: 8px;
-    height: 40px;
-    align-items: center;
 
-    &:hover {
-        background-color: #9547A5;
-    }
 }
 
-/* .btn-primary:hover {
+.btn-secondary {
+    background-color: #144A72;
+}
+
+.btn-secondary:hover {
+    background-color: #2374A4;
+}
+
+.btn-primary:hover {
     background-color: #9547A5;
-} */
+}
 
 .hero {
     background-image: url(img/hero-background.png);
@@ -63,22 +74,22 @@ body {
     margin-bottom: 32px;
 }
 
-.subtitle-seccion {
+.subtitle-section {
     padding-left: 156px;
     padding-right: 156px;
     margin-top: 96px;
-
-    span {
-        color: #73B6D2;
-    }
 }
 
-.subtitle-seccion h2 {
+.subtitle-section h2 {
     font-size: 32px;
     line-height: 2;
     font-weight: 600;
     color: #E2E7E9;
     text-align: center;
+}
+
+.subtitle-section span {
+    color: #73B6D2;
 }
 
 .hero p {
@@ -93,6 +104,21 @@ body {
     width: 656px;
 }
 
+.hero .menu {
+    display: flex;
+    gap: 20px;
+}
+
+.hero .menu a{
+    color: #e2e7e9;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.hero .menu a:hover {
+    text-decoration: underline;
+}
+
 .kit {
     padding-top: 200px;
     display: flex;
@@ -105,9 +131,9 @@ body {
     color: #F8FBFB;
     font-size: 32px;
     font-weight: bold;
-    align-items: center;
-    display: flex;
     text-align: center;
+    display: flex;
+    align-items: center;
     gap: 16px;
 }
 
@@ -115,4 +141,152 @@ body {
     color: #E2E7E9;
     font-size: 16px;
     line-height: 1.4;
+}
+
+.planos-assinatura {
+    height: 100vh;
+}
+
+.planos-assinatura h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #F8F8FB;
+    text-align: center;
+}
+
+.planos-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:16px;
+    margin-top: 96px;
+}
+
+.card-plano {
+    background-color: #000F1F;
+    border: solid 1px #002347;
+    border-radius: 24px;
+    width: 288px;
+    height: 416px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content:space-between;
+}
+
+.plano-pagamento-conteiner {
+    display: flex;
+    justify-content: space-between;
+}
+
+.plano-pagamento-conteiner .plano-pagamento {
+    color: #c59dd2;
+}
+
+.badge {
+    background-color: #002347;
+    color: #e2e7e9;
+    text-transform: uppercase;
+    font-size: 10px;
+    font-weight: bold;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 8px;
+    padding-top: 8px;
+    border-radius: 16px;
+}
+
+.plano-pagamento {
+    color: #73B6D2;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.card-plano h2 {
+    color: #F8FBFB;
+    font-size: 40px;
+}
+
+.card-plano h2 span {
+    font-size: 16px;
+}
+
+.preco-anual {
+    font-size: 14px;
+    color: #BAC6C9;
+}
+
+.card-plano ul {
+    color: #E2E7E9;
+    font-size: 12px;
+    line-height: 1.4;
+    list-style: none;
+       
+}
+.card-plano ul li{
+    display: flex;
+    align-items: center;
+    justify-content: start;
+}
+
+
+
+
+
+footer {
+    background-image: url(img/book-trace-background.png);
+    background-size: cover;
+    height: 415px;
+    padding: 160px;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer .logo-social {
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+}
+
+footer .logo-social hr {
+    border: solid 1px #002347;
+}
+
+footer .social-icons {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer nav {
+    width: fit-content;
+    display: flex;
+    gap: 56px;
+}
+
+footer h3 {
+    color: #E2E7E9;
+    font-size: 16px;
+    margin-bottom: 20px;
+
+}
+
+footer nav a {
+    color: #73B6D2;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+footer nav a:hover {
+    color: #E2E7E9;
+}
+
+footer ul {
+    list-style-type: none;
+}
+
+footer ul li {
+    margin-bottom: 12px;
 }
