@@ -9,13 +9,13 @@ body {
     min-height: 100vh;
     font-family: "Raleway", sans-serif;
 }
+html{
+    scroll-behavior: smooth;
+}
 
 body {
     background-color: #00050A;
-}
 
-html {
-    scroll-behavior: smooth;
 }
 
 .hero header {
@@ -25,6 +25,18 @@ html {
     justify-content: space-between;
     align-items: center;
 
+}
+.hero .menu {
+    display: flex;
+    gap:20px;
+}
+.hero .menu a{
+    color:#E2E7E9;
+    text-decoration: none;
+    font-size: 16px;
+}
+.hero .menu a:hover{
+    text-decoration: overline;
 }
 
 .btn-primary,
@@ -104,23 +116,9 @@ html {
     width: 656px;
 }
 
-.hero .menu {
-    display: flex;
-    gap: 20px;
-}
-
-.hero .menu a{
-    color: #e2e7e9;
-    text-decoration: none;
-    font-size: 16px;
-}
-
-.hero .menu a:hover {
-    text-decoration: underline;
-}
-
-.kit {
+.kit{
     padding-top: 200px;
+    padding-bottom: 200px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -150,16 +148,17 @@ html {
 .planos-assinatura h2 {
     font-size: 32px;
     font-weight: bold;
-    color: #F8F8FB;
+    color: #F8FBFB;
     text-align: center;
+
 }
 
-.planos-container{
+.planos-container {
+    margin-top: 96px;
     display: flex;
     justify-content: center;
     align-items: center;
-    gap:16px;
-    margin-top: 96px;
+    gap: 16px;
 }
 
 .card-plano {
@@ -171,28 +170,28 @@ html {
     padding: 32px;
     display: flex;
     flex-direction: column;
-    justify-content:space-between;
-}
-
-.plano-pagamento-conteiner {
-    display: flex;
     justify-content: space-between;
 }
 
-.plano-pagamento-conteiner .plano-pagamento {
-    color: #c59dd2;
+.plano-pagamento-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.badge {
+.plano-pagamento-container .plano-pagamento {
+    color: #C59DD2;
+}
+.badge{
     background-color: #002347;
-    color: #e2e7e9;
+    color:#E2E7E9;
     text-transform: uppercase;
     font-size: 10px;
     font-weight: bold;
     padding-left: 20px;
     padding-right: 20px;
-    padding-bottom: 8px;
     padding-top: 8px;
+    padding-bottom: 8px;
     border-radius: 16px;
 }
 
@@ -221,9 +220,10 @@ html {
     font-size: 12px;
     line-height: 1.4;
     list-style: none;
-       
+
 }
-.card-plano ul li{
+
+.card-plano ul li {
     display: flex;
     align-items: center;
     justify-content: start;

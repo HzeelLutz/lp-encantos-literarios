@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position</title>
+    <style>
+        body{
+            height: 200vh;
+            display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .card {
+            background-color: #000F1F;
+            border: solid 1px #002347;
+            border-radius: 24px;
+            width: 150px;
+            height: 100px;
+            padding: 32px;
+        }
+        .card-b{
+            background-color: brown;
+            position: fixed;
+            right: 20px;
+            top: 80px;
+        }
+        section{
+            background-color: #002347;
+            width: 100%;
+            display: flex;
+            position: relative;
+            padding: 40px;
+        }
+    </style>
+</head>
+
+<body>
+    <section>
+        <div class="card">
+            <img src="img/Bunny.png">
+        </div>
+        <div class="card card-b">
+            <img src="img/Bunny.png">
+        </div>
+    </section>
+</body>
+
+</html>
